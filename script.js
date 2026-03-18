@@ -43,7 +43,7 @@ async function getNames() {
 async function drawCharac() {
   const { names, movies } = await getNames();
 
-  new Chartist.Bar('.uno.ct-chart', { // 👈 fix selector too
+  new Chartist.Bar('.uno.ct-chart', {
     labels: names,
     series: [movies]
   }, {
